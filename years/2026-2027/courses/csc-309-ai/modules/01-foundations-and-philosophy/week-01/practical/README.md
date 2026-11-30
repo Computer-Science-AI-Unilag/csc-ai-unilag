@@ -1,4 +1,6 @@
-# Week 01 Practical: Face Recognition Lab
+# Foundations Practical: Face Recognition Lab
+
+This practical took place on 6 November 2026, following the combined Weeks 01 and 02 lecture on 4 November.
 
 ## Purpose
 

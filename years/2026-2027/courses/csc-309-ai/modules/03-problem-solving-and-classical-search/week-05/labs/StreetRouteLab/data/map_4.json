@@ -1,0 +1,556 @@
+{
+  "name": "Garden Avenues",
+  "description": "Garden streets with varied segment speeds.",
+  "start": "S",
+  "goal": "G",
+  "km_per_unit": 0.004,
+  "junctions": {
+    "S": [
+      100.0,
+      100.0
+    ],
+    "A": [
+      366.67,
+      100.0
+    ],
+    "B": [
+      633.33,
+      100.0
+    ],
+    "C": [
+      900.0,
+      100.0
+    ],
+    "D": [
+      100.0,
+      250.0
+    ],
+    "E": [
+      366.67,
+      250.0
+    ],
+    "F": [
+      633.33,
+      250.0
+    ],
+    "X": [
+      900.0,
+      250.0
+    ],
+    "H": [
+      100.0,
+      400.0
+    ],
+    "I": [
+      366.67,
+      400.0
+    ],
+    "J": [
+      633.33,
+      400.0
+    ],
+    "K": [
+      900.0,
+      400.0
+    ],
+    "L": [
+      100.0,
+      550.0
+    ],
+    "M": [
+      366.67,
+      550.0
+    ],
+    "N": [
+      633.33,
+      550.0
+    ],
+    "G": [
+      900.0,
+      550.0
+    ]
+  },
+  "roads": [
+    {
+      "id": "R01",
+      "name": "Garden Avenue 1",
+      "source": "S",
+      "target": "A",
+      "one_way": false,
+      "distance_km": 1.07,
+      "average_speed_kmh": 20,
+      "points": [
+        [
+          100.0,
+          100.0
+        ],
+        [
+          366.67,
+          100.0
+        ]
+      ]
+    },
+    {
+      "id": "R02",
+      "name": "Garden Avenue 1",
+      "source": "A",
+      "target": "B",
+      "one_way": false,
+      "distance_km": 1.07,
+      "average_speed_kmh": 35,
+      "points": [
+        [
+          366.67,
+          100.0
+        ],
+        [
+          633.33,
+          100.0
+        ]
+      ]
+    },
+    {
+      "id": "R03",
+      "name": "Garden Avenue 1",
+      "source": "B",
+      "target": "C",
+      "one_way": false,
+      "distance_km": 1.07,
+      "average_speed_kmh": 35,
+      "points": [
+        [
+          633.33,
+          100.0
+        ],
+        [
+          900.0,
+          100.0
+        ]
+      ]
+    },
+    {
+      "id": "R04",
+      "name": "Garden Avenue 2",
+      "source": "E",
+      "target": "D",
+      "one_way": true,
+      "distance_km": 1.07,
+      "average_speed_kmh": 50,
+      "points": [
+        [
+          366.67,
+          250.0
+        ],
+        [
+          100.0,
+          250.0
+        ]
+      ]
+    },
+    {
+      "id": "R05",
+      "name": "Garden Avenue 2",
+      "source": "E",
+      "target": "F",
+      "one_way": true,
+      "distance_km": 1.07,
+      "average_speed_kmh": 45,
+      "points": [
+        [
+          366.67,
+          250.0
+        ],
+        [
+          633.33,
+          250.0
+        ]
+      ]
+    },
+    {
+      "id": "R06",
+      "name": "Garden Avenue 2",
+      "source": "F",
+      "target": "X",
+      "one_way": false,
+      "distance_km": 1.07,
+      "average_speed_kmh": 20,
+      "points": [
+        [
+          633.33,
+          250.0
+        ],
+        [
+          900.0,
+          250.0
+        ]
+      ]
+    },
+    {
+      "id": "R07",
+      "name": "Garden Avenue 3",
+      "source": "H",
+      "target": "I",
+      "one_way": true,
+      "distance_km": 1.07,
+      "average_speed_kmh": 30,
+      "points": [
+        [
+          100.0,
+          400.0
+        ],
+        [
+          366.67,
+          400.0
+        ]
+      ]
+    },
+    {
+      "id": "R08",
+      "name": "Garden Avenue 3",
+      "source": "I",
+      "target": "J",
+      "one_way": false,
+      "distance_km": 1.07,
+      "average_speed_kmh": 20,
+      "points": [
+        [
+          366.67,
+          400.0
+        ],
+        [
+          633.33,
+          400.0
+        ]
+      ]
+    },
+    {
+      "id": "R09",
+      "name": "Garden Avenue 3",
+      "source": "J",
+      "target": "K",
+      "one_way": true,
+      "distance_km": 1.07,
+      "average_speed_kmh": 30,
+      "points": [
+        [
+          633.33,
+          400.0
+        ],
+        [
+          900.0,
+          400.0
+        ]
+      ]
+    },
+    {
+      "id": "R10",
+      "name": "Garden Avenue 4",
+      "source": "L",
+      "target": "M",
+      "one_way": false,
+      "distance_km": 1.07,
+      "average_speed_kmh": 25,
+      "points": [
+        [
+          100.0,
+          550.0
+        ],
+        [
+          366.67,
+          550.0
+        ]
+      ]
+    },
+    {
+      "id": "R11",
+      "name": "Garden Avenue 4",
+      "source": "M",
+      "target": "N",
+      "one_way": false,
+      "distance_km": 1.07,
+      "average_speed_kmh": 30,
+      "points": [
+        [
+          366.67,
+          550.0
+        ],
+        [
+          633.33,
+          550.0
+        ]
+      ]
+    },
+    {
+      "id": "R12",
+      "name": "Garden Avenue 4",
+      "source": "N",
+      "target": "G",
+      "one_way": false,
+      "distance_km": 1.07,
+      "average_speed_kmh": 25,
+      "points": [
+        [
+          633.33,
+          550.0
+        ],
+        [
+          900.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "id": "R13",
+      "name": "Garden Street 1",
+      "source": "S",
+      "target": "D",
+      "one_way": false,
+      "distance_km": 0.6,
+      "average_speed_kmh": 25,
+      "points": [
+        [
+          100.0,
+          100.0
+        ],
+        [
+          100.0,
+          250.0
+        ]
+      ]
+    },
+    {
+      "id": "R14",
+      "name": "Garden Street 2",
+      "source": "E",
+      "target": "A",
+      "one_way": true,
+      "distance_km": 0.6,
+      "average_speed_kmh": 45,
+      "points": [
+        [
+          366.67,
+          250.0
+        ],
+        [
+          366.67,
+          100.0
+        ]
+      ]
+    },
+    {
+      "id": "R15",
+      "name": "Garden Street 3",
+      "source": "B",
+      "target": "F",
+      "one_way": true,
+      "distance_km": 0.6,
+      "average_speed_kmh": 45,
+      "points": [
+        [
+          633.33,
+          100.0
+        ],
+        [
+          633.33,
+          250.0
+        ]
+      ]
+    },
+    {
+      "id": "R16",
+      "name": "Garden Street 4",
+      "source": "C",
+      "target": "X",
+      "one_way": false,
+      "distance_km": 0.6,
+      "average_speed_kmh": 20,
+      "points": [
+        [
+          900.0,
+          100.0
+        ],
+        [
+          900.0,
+          250.0
+        ]
+      ]
+    },
+    {
+      "id": "R17",
+      "name": "Garden Street 1",
+      "source": "D",
+      "target": "H",
+      "one_way": false,
+      "distance_km": 0.6,
+      "average_speed_kmh": 35,
+      "points": [
+        [
+          100.0,
+          250.0
+        ],
+        [
+          100.0,
+          400.0
+        ]
+      ]
+    },
+    {
+      "id": "R18",
+      "name": "Garden Street 2",
+      "source": "E",
+      "target": "I",
+      "one_way": true,
+      "distance_km": 0.6,
+      "average_speed_kmh": 40,
+      "points": [
+        [
+          366.67,
+          250.0
+        ],
+        [
+          366.67,
+          400.0
+        ]
+      ]
+    },
+    {
+      "id": "R19",
+      "name": "Garden Street 3",
+      "source": "F",
+      "target": "J",
+      "one_way": false,
+      "distance_km": 0.6,
+      "average_speed_kmh": 50,
+      "points": [
+        [
+          633.33,
+          250.0
+        ],
+        [
+          633.33,
+          400.0
+        ]
+      ]
+    },
+    {
+      "id": "R20",
+      "name": "Garden Street 4",
+      "source": "X",
+      "target": "K",
+      "one_way": false,
+      "distance_km": 0.6,
+      "average_speed_kmh": 45,
+      "points": [
+        [
+          900.0,
+          250.0
+        ],
+        [
+          900.0,
+          400.0
+        ]
+      ]
+    },
+    {
+      "id": "R21",
+      "name": "Garden Street 1",
+      "source": "H",
+      "target": "L",
+      "one_way": false,
+      "distance_km": 0.6,
+      "average_speed_kmh": 30,
+      "points": [
+        [
+          100.0,
+          400.0
+        ],
+        [
+          100.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "id": "R22",
+      "name": "Garden Street 2",
+      "source": "I",
+      "target": "M",
+      "one_way": false,
+      "distance_km": 0.6,
+      "average_speed_kmh": 40,
+      "points": [
+        [
+          366.67,
+          400.0
+        ],
+        [
+          366.67,
+          550.0
+        ]
+      ]
+    },
+    {
+      "id": "R23",
+      "name": "Garden Street 3",
+      "source": "J",
+      "target": "N",
+      "one_way": true,
+      "distance_km": 0.6,
+      "average_speed_kmh": 50,
+      "points": [
+        [
+          633.33,
+          400.0
+        ],
+        [
+          633.33,
+          550.0
+        ]
+      ]
+    },
+    {
+      "id": "R24",
+      "name": "Garden Street 4",
+      "source": "K",
+      "target": "G",
+      "one_way": false,
+      "distance_km": 0.6,
+      "average_speed_kmh": 20,
+      "points": [
+        [
+          900.0,
+          400.0
+        ],
+        [
+          900.0,
+          550.0
+        ]
+      ]
+    }
+  ],
+  "features": [
+    {
+      "kind": "park",
+      "points": [
+        [
+          425,
+          285
+        ],
+        [
+          575,
+          285
+        ],
+        [
+          575,
+          365
+        ],
+        [
+          425,
+          365
+        ]
+      ],
+      "label": "Central Garden"
+    }
+  ],
+  "seed": 13
+}

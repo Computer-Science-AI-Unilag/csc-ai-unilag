@@ -1,0 +1,834 @@
+{
+  "name": "Diagonal Downtown",
+  "description": "Interior destination: enter G via C2. Diagonal links and mixed one-way streets create competing routes.",
+  "start": "S",
+  "goal": "G",
+  "km_per_unit": 0.004,
+  "junctions": {
+    "S": [
+      75.0,
+      75.0
+    ],
+    "A2": [
+      281.5,
+      75.0
+    ],
+    "A3": [
+      500.0,
+      75.0
+    ],
+    "A4": [
+      716.5,
+      75.0
+    ],
+    "A5": [
+      925.0,
+      75.0
+    ],
+    "B1": [
+      75.0,
+      223.67
+    ],
+    "B2": [
+      290.5,
+      259.67
+    ],
+    "B3": [
+      487.0,
+      224.67
+    ],
+    "B4": [
+      720.5,
+      221.67
+    ],
+    "B5": [
+      925.0,
+      259.67
+    ],
+    "C1": [
+      75.0,
+      421.33
+    ],
+    "C2": [
+      297.5,
+      388.33
+    ],
+    "G": [
+      519.0,
+      388.33
+    ],
+    "C4": [
+      707.5,
+      420.33
+    ],
+    "C5": [
+      925.0,
+      397.33
+    ],
+    "D1": [
+      75.0,
+      575.0
+    ],
+    "D2": [
+      296.5,
+      575.0
+    ],
+    "D3": [
+      501.0,
+      575.0
+    ],
+    "D4": [
+      730.5,
+      575.0
+    ],
+    "D5": [
+      925.0,
+      575.0
+    ]
+  },
+  "roads": [
+    {
+      "id": "R001",
+      "name": "Cedar Street 1",
+      "source": "S",
+      "target": "A2",
+      "one_way": false,
+      "distance_km": 0.83,
+      "average_speed_kmh": 60,
+      "points": [
+        [
+          75.0,
+          75.0
+        ],
+        [
+          281.5,
+          75.0
+        ]
+      ]
+    },
+    {
+      "id": "R002",
+      "name": "Station Road 2",
+      "source": "A2",
+      "target": "A3",
+      "one_way": false,
+      "distance_km": 0.88,
+      "average_speed_kmh": 50,
+      "points": [
+        [
+          281.5,
+          75.0
+        ],
+        [
+          500.0,
+          75.0
+        ]
+      ]
+    },
+    {
+      "id": "R003",
+      "name": "Market Lane 3",
+      "source": "A3",
+      "target": "A4",
+      "one_way": false,
+      "distance_km": 0.87,
+      "average_speed_kmh": 20,
+      "points": [
+        [
+          500.0,
+          75.0
+        ],
+        [
+          716.5,
+          75.0
+        ]
+      ]
+    },
+    {
+      "id": "R004",
+      "name": "College Avenue 4",
+      "source": "A4",
+      "target": "A5",
+      "one_way": false,
+      "distance_km": 0.84,
+      "average_speed_kmh": 60,
+      "points": [
+        [
+          716.5,
+          75.0
+        ],
+        [
+          925.0,
+          75.0
+        ]
+      ]
+    },
+    {
+      "id": "R005",
+      "name": "Cedar Street 5",
+      "source": "B1",
+      "target": "B2",
+      "one_way": true,
+      "distance_km": 0.88,
+      "average_speed_kmh": 20,
+      "points": [
+        [
+          75.0,
+          223.67
+        ],
+        [
+          290.5,
+          259.67
+        ]
+      ]
+    },
+    {
+      "id": "R006",
+      "name": "Station Road 6",
+      "source": "B2",
+      "target": "B3",
+      "one_way": false,
+      "distance_km": 0.8,
+      "average_speed_kmh": 25,
+      "points": [
+        [
+          290.5,
+          259.67
+        ],
+        [
+          487.0,
+          224.67
+        ]
+      ]
+    },
+    {
+      "id": "R007",
+      "name": "Market Lane 7",
+      "source": "B3",
+      "target": "B4",
+      "one_way": false,
+      "distance_km": 0.94,
+      "average_speed_kmh": 20,
+      "points": [
+        [
+          487.0,
+          224.67
+        ],
+        [
+          720.5,
+          221.67
+        ]
+      ]
+    },
+    {
+      "id": "R008",
+      "name": "College Avenue 8",
+      "source": "B4",
+      "target": "B5",
+      "one_way": false,
+      "distance_km": 0.84,
+      "average_speed_kmh": 25,
+      "points": [
+        [
+          720.5,
+          221.67
+        ],
+        [
+          925.0,
+          259.67
+        ]
+      ]
+    },
+    {
+      "id": "R009",
+      "name": "Cedar Street 9",
+      "source": "C1",
+      "target": "C2",
+      "one_way": false,
+      "distance_km": 0.9,
+      "average_speed_kmh": 25,
+      "points": [
+        [
+          75.0,
+          421.33
+        ],
+        [
+          297.5,
+          388.33
+        ]
+      ]
+    },
+    {
+      "id": "R010",
+      "name": "Station Road 10",
+      "source": "C2",
+      "target": "G",
+      "one_way": false,
+      "distance_km": 0.89,
+      "average_speed_kmh": 15,
+      "points": [
+        [
+          297.5,
+          388.33
+        ],
+        [
+          519.0,
+          388.33
+        ]
+      ]
+    },
+    {
+      "id": "R011",
+      "name": "Market Lane 11",
+      "source": "G",
+      "target": "C4",
+      "one_way": true,
+      "distance_km": 0.77,
+      "average_speed_kmh": 30,
+      "points": [
+        [
+          519.0,
+          388.33
+        ],
+        [
+          707.5,
+          420.33
+        ]
+      ]
+    },
+    {
+      "id": "R012",
+      "name": "College Avenue 12",
+      "source": "C5",
+      "target": "C4",
+      "one_way": true,
+      "distance_km": 0.88,
+      "average_speed_kmh": 20,
+      "points": [
+        [
+          925.0,
+          397.33
+        ],
+        [
+          707.5,
+          420.33
+        ]
+      ]
+    },
+    {
+      "id": "R013",
+      "name": "Cedar Street 13",
+      "source": "D2",
+      "target": "D1",
+      "one_way": true,
+      "distance_km": 0.89,
+      "average_speed_kmh": 40,
+      "points": [
+        [
+          296.5,
+          575.0
+        ],
+        [
+          75.0,
+          575.0
+        ]
+      ]
+    },
+    {
+      "id": "R014",
+      "name": "Station Road 14",
+      "source": "D2",
+      "target": "D3",
+      "one_way": true,
+      "distance_km": 0.82,
+      "average_speed_kmh": 40,
+      "points": [
+        [
+          296.5,
+          575.0
+        ],
+        [
+          501.0,
+          575.0
+        ]
+      ]
+    },
+    {
+      "id": "R015",
+      "name": "Market Lane 15",
+      "source": "D3",
+      "target": "D4",
+      "one_way": false,
+      "distance_km": 0.92,
+      "average_speed_kmh": 25,
+      "points": [
+        [
+          501.0,
+          575.0
+        ],
+        [
+          730.5,
+          575.0
+        ]
+      ]
+    },
+    {
+      "id": "R016",
+      "name": "College Avenue 16",
+      "source": "D4",
+      "target": "D5",
+      "one_way": false,
+      "distance_km": 0.78,
+      "average_speed_kmh": 40,
+      "points": [
+        [
+          730.5,
+          575.0
+        ],
+        [
+          925.0,
+          575.0
+        ]
+      ]
+    },
+    {
+      "id": "R017",
+      "name": "Cedar Street 17",
+      "source": "S",
+      "target": "B1",
+      "one_way": false,
+      "distance_km": 0.6,
+      "average_speed_kmh": 35,
+      "points": [
+        [
+          75.0,
+          75.0
+        ],
+        [
+          75.0,
+          223.67
+        ]
+      ]
+    },
+    {
+      "id": "R018",
+      "name": "Station Road 18",
+      "source": "A2",
+      "target": "B2",
+      "one_way": false,
+      "distance_km": 0.74,
+      "average_speed_kmh": 60,
+      "points": [
+        [
+          281.5,
+          75.0
+        ],
+        [
+          290.5,
+          259.67
+        ]
+      ]
+    },
+    {
+      "id": "R019",
+      "name": "Market Lane 19",
+      "source": "A3",
+      "target": "B3",
+      "one_way": false,
+      "distance_km": 0.61,
+      "average_speed_kmh": 50,
+      "points": [
+        [
+          500.0,
+          75.0
+        ],
+        [
+          487.0,
+          224.67
+        ]
+      ]
+    },
+    {
+      "id": "R020",
+      "name": "College Avenue 20",
+      "source": "B4",
+      "target": "A4",
+      "one_way": false,
+      "distance_km": 0.59,
+      "average_speed_kmh": 15,
+      "points": [
+        [
+          720.5,
+          221.67
+        ],
+        [
+          716.5,
+          75.0
+        ]
+      ]
+    },
+    {
+      "id": "R021",
+      "name": "Cedar Street 21",
+      "source": "A5",
+      "target": "B5",
+      "one_way": false,
+      "distance_km": 0.74,
+      "average_speed_kmh": 30,
+      "points": [
+        [
+          925.0,
+          75.0
+        ],
+        [
+          925.0,
+          259.67
+        ]
+      ]
+    },
+    {
+      "id": "R022",
+      "name": "Station Road 22",
+      "source": "C1",
+      "target": "B1",
+      "one_way": false,
+      "distance_km": 0.8,
+      "average_speed_kmh": 40,
+      "points": [
+        [
+          75.0,
+          421.33
+        ],
+        [
+          75.0,
+          223.67
+        ]
+      ]
+    },
+    {
+      "id": "R023",
+      "name": "Market Lane 23",
+      "source": "B2",
+      "target": "C2",
+      "one_way": false,
+      "distance_km": 0.52,
+      "average_speed_kmh": 50,
+      "points": [
+        [
+          290.5,
+          259.67
+        ],
+        [
+          297.5,
+          388.33
+        ]
+      ]
+    },
+    {
+      "id": "R024",
+      "name": "College Avenue 24",
+      "source": "G",
+      "target": "B3",
+      "one_way": true,
+      "distance_km": 0.67,
+      "average_speed_kmh": 15,
+      "points": [
+        [
+          519.0,
+          388.33
+        ],
+        [
+          487.0,
+          224.67
+        ]
+      ]
+    },
+    {
+      "id": "R025",
+      "name": "Cedar Street 25",
+      "source": "C4",
+      "target": "B4",
+      "one_way": false,
+      "distance_km": 0.8,
+      "average_speed_kmh": 30,
+      "points": [
+        [
+          707.5,
+          420.33
+        ],
+        [
+          720.5,
+          221.67
+        ]
+      ]
+    },
+    {
+      "id": "R026",
+      "name": "Station Road 26",
+      "source": "C5",
+      "target": "B5",
+      "one_way": false,
+      "distance_km": 0.56,
+      "average_speed_kmh": 25,
+      "points": [
+        [
+          925.0,
+          397.33
+        ],
+        [
+          925.0,
+          259.67
+        ]
+      ]
+    },
+    {
+      "id": "R027",
+      "name": "Market Lane 27",
+      "source": "C1",
+      "target": "D1",
+      "one_way": false,
+      "distance_km": 0.62,
+      "average_speed_kmh": 40,
+      "points": [
+        [
+          75.0,
+          421.33
+        ],
+        [
+          75.0,
+          575.0
+        ]
+      ]
+    },
+    {
+      "id": "R028",
+      "name": "College Avenue 28",
+      "source": "D2",
+      "target": "C2",
+      "one_way": false,
+      "distance_km": 0.75,
+      "average_speed_kmh": 40,
+      "points": [
+        [
+          296.5,
+          575.0
+        ],
+        [
+          297.5,
+          388.33
+        ]
+      ]
+    },
+    {
+      "id": "R029",
+      "name": "Cedar Street 29",
+      "source": "G",
+      "target": "D3",
+      "one_way": true,
+      "distance_km": 0.76,
+      "average_speed_kmh": 40,
+      "points": [
+        [
+          519.0,
+          388.33
+        ],
+        [
+          501.0,
+          575.0
+        ]
+      ]
+    },
+    {
+      "id": "R030",
+      "name": "Station Road 30",
+      "source": "C4",
+      "target": "D4",
+      "one_way": false,
+      "distance_km": 0.63,
+      "average_speed_kmh": 60,
+      "points": [
+        [
+          707.5,
+          420.33
+        ],
+        [
+          730.5,
+          575.0
+        ]
+      ]
+    },
+    {
+      "id": "R031",
+      "name": "Market Lane 31",
+      "source": "C5",
+      "target": "D5",
+      "one_way": false,
+      "distance_km": 0.72,
+      "average_speed_kmh": 40,
+      "points": [
+        [
+          925.0,
+          397.33
+        ],
+        [
+          925.0,
+          575.0
+        ]
+      ]
+    },
+    {
+      "id": "R032",
+      "name": "Diagonal Link 32",
+      "source": "A2",
+      "target": "B3",
+      "one_way": true,
+      "distance_km": 1.02,
+      "average_speed_kmh": 20,
+      "points": [
+        [
+          281.5,
+          75.0
+        ],
+        [
+          487.0,
+          224.67
+        ]
+      ]
+    },
+    {
+      "id": "R033",
+      "name": "Diagonal Link 33",
+      "source": "A4",
+      "target": "B3",
+      "one_way": true,
+      "distance_km": 1.1,
+      "average_speed_kmh": 50,
+      "points": [
+        [
+          716.5,
+          75.0
+        ],
+        [
+          487.0,
+          224.67
+        ]
+      ]
+    },
+    {
+      "id": "R034",
+      "name": "Diagonal Link 34",
+      "source": "B1",
+      "target": "C2",
+      "one_way": true,
+      "distance_km": 1.11,
+      "average_speed_kmh": 30,
+      "points": [
+        [
+          75.0,
+          223.67
+        ],
+        [
+          297.5,
+          388.33
+        ]
+      ]
+    },
+    {
+      "id": "R035",
+      "name": "Diagonal Link 35",
+      "source": "C2",
+      "target": "B3",
+      "one_way": true,
+      "distance_km": 1.01,
+      "average_speed_kmh": 60,
+      "points": [
+        [
+          297.5,
+          388.33
+        ],
+        [
+          487.0,
+          224.67
+        ]
+      ]
+    },
+    {
+      "id": "R036",
+      "name": "Diagonal Link 36",
+      "source": "B5",
+      "target": "C4",
+      "one_way": true,
+      "distance_km": 1.09,
+      "average_speed_kmh": 60,
+      "points": [
+        [
+          925.0,
+          259.67
+        ],
+        [
+          707.5,
+          420.33
+        ]
+      ]
+    },
+    {
+      "id": "R037",
+      "name": "Diagonal Link 37",
+      "source": "C2",
+      "target": "D1",
+      "one_way": true,
+      "distance_km": 1.17,
+      "average_speed_kmh": 35,
+      "points": [
+        [
+          297.5,
+          388.33
+        ],
+        [
+          75.0,
+          575.0
+        ]
+      ]
+    },
+    {
+      "id": "R038",
+      "name": "Diagonal Link 38",
+      "source": "D3",
+      "target": "C4",
+      "one_way": true,
+      "distance_km": 1.04,
+      "average_speed_kmh": 30,
+      "points": [
+        [
+          501.0,
+          575.0
+        ],
+        [
+          707.5,
+          420.33
+        ]
+      ]
+    },
+    {
+      "id": "R039",
+      "name": "Diagonal Link 39",
+      "source": "C4",
+      "target": "D5",
+      "one_way": true,
+      "distance_km": 1.07,
+      "average_speed_kmh": 25,
+      "points": [
+        [
+          707.5,
+          420.33
+        ],
+        [
+          925.0,
+          575.0
+        ]
+      ]
+    }
+  ],
+  "features": [],
+  "seed": 72
+}

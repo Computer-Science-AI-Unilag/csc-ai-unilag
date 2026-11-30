@@ -1,4 +1,4 @@
-# Week 02 Practical Labs
+# Week 03 Practical Labs
 
 The practical code is organised as two independent Python projects. Both require Python 3.10 or later and Tkinter for their graphical interfaces. They use no third-party Python packages.
 

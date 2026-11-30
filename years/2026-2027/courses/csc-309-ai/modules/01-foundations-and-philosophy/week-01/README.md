@@ -5,7 +5,7 @@
 **Module:** Foundations and Philosophy of AI
 **Lecturer:** Dr. Roselyn Isimeto
 **Facilitator:** Bunmi Akinremi
-**Date:** Not published
+**Date:** 4 November 2026 (Lectures 1 and 2); 6 November 2026 (face-recognition practical)
 **Status:** Lecture and practical materials archived
 
 ## Overview
@@ -18,6 +18,8 @@ Students should be able to define AI, describe major historical milestones, dist
 
 ## Lecture materials
 
+[Watch Lectures 1 and 2: Foundations and Philosophy of AI](https://www.youtube.com/watch?v=xh_poI9ggyU). Both curriculum weeks were covered in the lecture on 4 November.
+
 | Material | Description |
 | --- | --- |
 | [Week 01: Introduction to AI](materials/week1-introduction-to-ai.pdf) | Dr. Roselyn Isimeto's CSC 309 introduction lecture |
@@ -25,6 +27,8 @@ Students should be able to define AI, describe major historical milestones, dist
 | [AI Foundations lecture deck](materials/ai-foundations-lecture-bunmi.pptx) | Powerpoint version of Bunmi Akinremi's class |
 
 ## Practical class: Face recognition
+
+The practical took place on 6 November 2026.
 
 The [face-recognition lab notebook](practical/face-recognition-lab.ipynb) is the practical-class Colab resource. It guides students through image representation, eigenfaces with nearest-neighbour classification, hyperparameter effects, accuracy, false-accept and false-reject rates, and ethics.
 

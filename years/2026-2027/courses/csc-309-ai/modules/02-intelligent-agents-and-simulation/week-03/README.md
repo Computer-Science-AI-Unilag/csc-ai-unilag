@@ -1,4 +1,4 @@
-# Week 02: Intelligent Agents and Agent Architectures
+# Week 03: Intelligent Agents and Agent Architectures
 
 **Academic session:** 2026/2027 
 
@@ -9,19 +9,19 @@
 **Lecturer:** Dr. Roselyn Isimeto
 **Facilitator:** Daniel Alienyi
 
-**Date:** Not published
+**Date:** 11 November 2026
 
 **Status:** Recording, handouts, and practical labs archived
 
 ## Overview
 
-Week 02 develops the intelligent-agent view of AI: perception, action, feedback, policies, PEAS, internal state, and the relationship between an architecture, a policy, and an algorithm. The supporting material introduces reflex, model-based, goal-based, and utility-based agents alongside BFS, uniform-cost search, and A*. The practical labs make those concepts observable through particle/ant-foraging and Pacman search simulations.
+Week 03 develops the intelligent-agent view of AI: perception, action, feedback, policies, PEAS, internal state, and the relationship between an architecture, a policy, and an algorithm. The supporting material introduces reflex, model-based, goal-based, and utility-based agents alongside BFS, uniform-cost search, and A*. The practical labs make those concepts observable through particle/ant-foraging and Pacman search simulations.
 
 ## Watch the class
 
-[![Watch Week 02: Intelligent Agents and Agent Architectures](https://img.youtube.com/vi/XOiuMT6oPVA/hqdefault.jpg)](https://www.youtube.com/watch?v=XOiuMT6oPVA&t=2784s)
+[![Watch Lecture 3: Intelligent Agents and Simulation I](https://img.youtube.com/vi/XOiuMT6oPVA/hqdefault.jpg)](https://www.youtube.com/watch?v=XOiuMT6oPVA)
 
-[Watch the Week 02 recording from 46:24](https://www.youtube.com/watch?v=XOiuMT6oPVA&t=2784s).
+[Watch Lecture 3: Intelligent Agents and Simulation I](https://www.youtube.com/watch?v=XOiuMT6oPVA).
 
 ## Supporting materials
 
@@ -35,7 +35,7 @@ Week 02 develops the intelligent-agent view of AI: perception, action, feedback,
 
 ## Practical labs
 
-The [Week 02 labs](labs/README.md) contain cleaned, runnable source for two classroom simulations:
+The [Week 03 labs](labs/README.md) contain cleaned, runnable source for two classroom simulations:
 
 - [AgentLab](labs/agentlab/README.md): particles, agents, policies, and ant foraging.
 - [Pacman Lab](labs/pacman-lab/README.md): grid-world state, reflex agents, search, heuristics, and replanning.
