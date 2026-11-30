@@ -10,4 +10,5 @@ This module introduces Artificial Intelligence, its historical development, goal
 
 | Week | Topic | Materials |
 | --- | --- | --- |
-| [Week 01](week-01/README.md) | Introduction to Artificial Intelligence and face-recognition practical | Lecture PDFs, PowerPoint deck, and Colab notebook |
+| [Week 01](week-01/README.md) | Introduction to Artificial Intelligence | Lecture PDFs, PowerPoint deck, and shared practical |
+| [Week 02](week-02/README.md) | Human-like and rational behaviour; AI evaluation | Foundations materials and face-recognition practical |

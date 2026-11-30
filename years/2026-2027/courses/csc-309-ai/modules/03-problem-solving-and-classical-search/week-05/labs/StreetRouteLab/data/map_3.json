@@ -1,0 +1,475 @@
+{
+  "name": "Seafront Quarter",
+  "description": "Diagonal coastal views and mixed arterial speeds.",
+  "start": "S",
+  "goal": "G",
+  "km_per_unit": 0.004,
+  "junctions": {
+    "S": [
+      100.0,
+      100.0
+    ],
+    "A": [
+      366.67,
+      100.0
+    ],
+    "B": [
+      633.33,
+      100.0
+    ],
+    "C": [
+      900.0,
+      100.0
+    ],
+    "D": [
+      100.0,
+      325.0
+    ],
+    "E": [
+      366.67,
+      325.0
+    ],
+    "F": [
+      633.33,
+      325.0
+    ],
+    "X": [
+      900.0,
+      325.0
+    ],
+    "H": [
+      100.0,
+      550.0
+    ],
+    "I": [
+      366.67,
+      550.0
+    ],
+    "J": [
+      633.33,
+      550.0
+    ],
+    "G": [
+      900.0,
+      550.0
+    ]
+  },
+  "roads": [
+    {
+      "id": "R01",
+      "name": "Ocean Avenue 1",
+      "source": "S",
+      "target": "A",
+      "one_way": false,
+      "distance_km": 1.08,
+      "average_speed_kmh": 55,
+      "points": [
+        [
+          100.0,
+          100.0
+        ],
+        [
+          233.335,
+          114.0
+        ],
+        [
+          366.67,
+          100.0
+        ]
+      ]
+    },
+    {
+      "id": "R02",
+      "name": "Ocean Avenue 1",
+      "source": "A",
+      "target": "B",
+      "one_way": false,
+      "distance_km": 1.08,
+      "average_speed_kmh": 35,
+      "points": [
+        [
+          366.67,
+          100.0
+        ],
+        [
+          500.0,
+          114.0
+        ],
+        [
+          633.33,
+          100.0
+        ]
+      ]
+    },
+    {
+      "id": "R03",
+      "name": "Ocean Avenue 1",
+      "source": "B",
+      "target": "C",
+      "one_way": false,
+      "distance_km": 1.08,
+      "average_speed_kmh": 25,
+      "points": [
+        [
+          633.33,
+          100.0
+        ],
+        [
+          766.665,
+          114.0
+        ],
+        [
+          900.0,
+          100.0
+        ]
+      ]
+    },
+    {
+      "id": "R04",
+      "name": "Ocean Avenue 2",
+      "source": "D",
+      "target": "E",
+      "one_way": false,
+      "distance_km": 1.08,
+      "average_speed_kmh": 25,
+      "points": [
+        [
+          100.0,
+          325.0
+        ],
+        [
+          233.335,
+          339.0
+        ],
+        [
+          366.67,
+          325.0
+        ]
+      ]
+    },
+    {
+      "id": "R05",
+      "name": "Ocean Avenue 2",
+      "source": "E",
+      "target": "F",
+      "one_way": true,
+      "distance_km": 1.08,
+      "average_speed_kmh": 50,
+      "points": [
+        [
+          366.67,
+          325.0
+        ],
+        [
+          500.0,
+          339.0
+        ],
+        [
+          633.33,
+          325.0
+        ]
+      ]
+    },
+    {
+      "id": "R06",
+      "name": "Ocean Avenue 2",
+      "source": "X",
+      "target": "F",
+      "one_way": true,
+      "distance_km": 1.08,
+      "average_speed_kmh": 55,
+      "points": [
+        [
+          900.0,
+          325.0
+        ],
+        [
+          766.665,
+          339.0
+        ],
+        [
+          633.33,
+          325.0
+        ]
+      ]
+    },
+    {
+      "id": "R07",
+      "name": "Ocean Avenue 3",
+      "source": "H",
+      "target": "I",
+      "one_way": false,
+      "distance_km": 1.08,
+      "average_speed_kmh": 45,
+      "points": [
+        [
+          100.0,
+          550.0
+        ],
+        [
+          233.335,
+          564.0
+        ],
+        [
+          366.67,
+          550.0
+        ]
+      ]
+    },
+    {
+      "id": "R08",
+      "name": "Ocean Avenue 3",
+      "source": "I",
+      "target": "J",
+      "one_way": false,
+      "distance_km": 1.08,
+      "average_speed_kmh": 25,
+      "points": [
+        [
+          366.67,
+          550.0
+        ],
+        [
+          500.0,
+          564.0
+        ],
+        [
+          633.33,
+          550.0
+        ]
+      ]
+    },
+    {
+      "id": "R09",
+      "name": "Ocean Avenue 3",
+      "source": "J",
+      "target": "G",
+      "one_way": false,
+      "distance_km": 1.08,
+      "average_speed_kmh": 55,
+      "points": [
+        [
+          633.33,
+          550.0
+        ],
+        [
+          766.665,
+          564.0
+        ],
+        [
+          900.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "id": "R10",
+      "name": "Ocean Street 1",
+      "source": "S",
+      "target": "D",
+      "one_way": false,
+      "distance_km": 0.91,
+      "average_speed_kmh": 25,
+      "points": [
+        [
+          100.0,
+          100.0
+        ],
+        [
+          112.0,
+          212.5
+        ],
+        [
+          100.0,
+          325.0
+        ]
+      ]
+    },
+    {
+      "id": "R11",
+      "name": "Ocean Street 2",
+      "source": "A",
+      "target": "E",
+      "one_way": false,
+      "distance_km": 0.91,
+      "average_speed_kmh": 30,
+      "points": [
+        [
+          366.67,
+          100.0
+        ],
+        [
+          378.67,
+          212.5
+        ],
+        [
+          366.67,
+          325.0
+        ]
+      ]
+    },
+    {
+      "id": "R12",
+      "name": "Ocean Street 3",
+      "source": "B",
+      "target": "F",
+      "one_way": true,
+      "distance_km": 0.91,
+      "average_speed_kmh": 35,
+      "points": [
+        [
+          633.33,
+          100.0
+        ],
+        [
+          645.33,
+          212.5
+        ],
+        [
+          633.33,
+          325.0
+        ]
+      ]
+    },
+    {
+      "id": "R13",
+      "name": "Ocean Street 4",
+      "source": "C",
+      "target": "X",
+      "one_way": false,
+      "distance_km": 0.91,
+      "average_speed_kmh": 20,
+      "points": [
+        [
+          900.0,
+          100.0
+        ],
+        [
+          912.0,
+          212.5
+        ],
+        [
+          900.0,
+          325.0
+        ]
+      ]
+    },
+    {
+      "id": "R14",
+      "name": "Ocean Street 1",
+      "source": "D",
+      "target": "H",
+      "one_way": false,
+      "distance_km": 0.91,
+      "average_speed_kmh": 20,
+      "points": [
+        [
+          100.0,
+          325.0
+        ],
+        [
+          112.0,
+          437.5
+        ],
+        [
+          100.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "id": "R15",
+      "name": "Ocean Street 2",
+      "source": "E",
+      "target": "I",
+      "one_way": true,
+      "distance_km": 0.91,
+      "average_speed_kmh": 35,
+      "points": [
+        [
+          366.67,
+          325.0
+        ],
+        [
+          378.67,
+          437.5
+        ],
+        [
+          366.67,
+          550.0
+        ]
+      ]
+    },
+    {
+      "id": "R16",
+      "name": "Ocean Street 3",
+      "source": "J",
+      "target": "F",
+      "one_way": true,
+      "distance_km": 0.91,
+      "average_speed_kmh": 25,
+      "points": [
+        [
+          633.33,
+          550.0
+        ],
+        [
+          645.33,
+          437.5
+        ],
+        [
+          633.33,
+          325.0
+        ]
+      ]
+    },
+    {
+      "id": "R17",
+      "name": "Ocean Street 4",
+      "source": "X",
+      "target": "G",
+      "one_way": false,
+      "distance_km": 0.91,
+      "average_speed_kmh": 30,
+      "points": [
+        [
+          900.0,
+          325.0
+        ],
+        [
+          912.0,
+          437.5
+        ],
+        [
+          900.0,
+          550.0
+        ]
+      ]
+    }
+  ],
+  "features": [
+    {
+      "kind": "water",
+      "points": [
+        [
+          0,
+          610
+        ],
+        [
+          1000,
+          600
+        ],
+        [
+          1000,
+          650
+        ],
+        [
+          0,
+          650
+        ]
+      ],
+      "label": "Coast"
+    }
+  ],
+  "seed": 12
+}

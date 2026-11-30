@@ -25,7 +25,7 @@ The archive supports reusable AI learning materials, practical exploration, resp
 
 ## Lecture schedule and practical resources
 
-The documented sessions are [Week 01](courses/csc-309-ai/modules/01-foundations-and-philosophy/week-01/README.md), which includes a face-recognition practical, and [Week 02](courses/csc-309-ai/modules/02-intelligent-agents-and-simulation/week-02/README.md), which includes its published recording. Practical resources remain beside the relevant week.
+Foundations spans [Weeks 01–02](courses/csc-309-ai/modules/01-foundations-and-philosophy/README.md), including the face-recognition practical. [Week 03](courses/csc-309-ai/modules/02-intelligent-agents-and-simulation/week-03/README.md) includes the agent recording; [classical search](courses/csc-309-ai/modules/03-problem-solving-and-classical-search/README.md) spans Weeks 05–06.
 
 ## Contributions and acknowledgements
 

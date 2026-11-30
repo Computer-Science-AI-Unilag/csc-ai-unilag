@@ -23,7 +23,8 @@ Students work with foundational AI concepts, rational agents, PEAS analysis, sea
 - [Course resources](resources.md)
 - [Module 01: Foundations and Philosophy of AI](modules/01-foundations-and-philosophy/README.md)
 - [Module 02: Intelligent Agents and Simulation](modules/02-intelligent-agents-and-simulation/README.md)
+- [Module 03: Problem Solving and Classical Search](modules/03-problem-solving-and-classical-search/README.md)
 
 ## Practical sessions, assignments, and recordings
 
-Practical work sits beside the relevant week. Week 01 includes a face-recognition lab; Week 02 includes an agent-architectures recording. Published recordings are listed in the [recording index](../../recordings.md).
+Foundations spans Weeks 01 and 02, including a face-recognition lab. Intelligent agents spans Weeks 03 and 04; the archived recording is listed in the [recording index](../../recordings.md). Classical search spans Weeks 05 and 06.

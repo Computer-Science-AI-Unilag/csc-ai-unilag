@@ -1,0 +1,384 @@
+{
+  "name": "Market District",
+  "description": "Mixed speeds across inner streets and the perimeter.",
+  "start": "S",
+  "goal": "G",
+  "km_per_unit": 0.004,
+  "junctions": {
+    "S": [
+      100.0,
+      100.0
+    ],
+    "A": [
+      366.67,
+      100.0
+    ],
+    "B": [
+      633.33,
+      100.0
+    ],
+    "C": [
+      900.0,
+      100.0
+    ],
+    "D": [
+      100.0,
+      325.0
+    ],
+    "E": [
+      366.67,
+      325.0
+    ],
+    "F": [
+      633.33,
+      325.0
+    ],
+    "X": [
+      900.0,
+      325.0
+    ],
+    "H": [
+      100.0,
+      550.0
+    ],
+    "I": [
+      366.67,
+      550.0
+    ],
+    "J": [
+      633.33,
+      550.0
+    ],
+    "G": [
+      900.0,
+      550.0
+    ]
+  },
+  "roads": [
+    {
+      "id": "R01",
+      "name": "Market Avenue 1",
+      "source": "S",
+      "target": "A",
+      "one_way": false,
+      "distance_km": 1.07,
+      "average_speed_kmh": 25,
+      "points": [
+        [
+          100.0,
+          100.0
+        ],
+        [
+          366.67,
+          100.0
+        ]
+      ]
+    },
+    {
+      "id": "R02",
+      "name": "Market Avenue 1",
+      "source": "A",
+      "target": "B",
+      "one_way": false,
+      "distance_km": 1.07,
+      "average_speed_kmh": 60,
+      "points": [
+        [
+          366.67,
+          100.0
+        ],
+        [
+          633.33,
+          100.0
+        ]
+      ]
+    },
+    {
+      "id": "R03",
+      "name": "Market Avenue 1",
+      "source": "B",
+      "target": "C",
+      "one_way": false,
+      "distance_km": 1.07,
+      "average_speed_kmh": 45,
+      "points": [
+        [
+          633.33,
+          100.0
+        ],
+        [
+          900.0,
+          100.0
+        ]
+      ]
+    },
+    {
+      "id": "R04",
+      "name": "Market Avenue 2",
+      "source": "E",
+      "target": "D",
+      "one_way": true,
+      "distance_km": 1.07,
+      "average_speed_kmh": 55,
+      "points": [
+        [
+          366.67,
+          325.0
+        ],
+        [
+          100.0,
+          325.0
+        ]
+      ]
+    },
+    {
+      "id": "R05",
+      "name": "Market Avenue 2",
+      "source": "E",
+      "target": "F",
+      "one_way": true,
+      "distance_km": 1.07,
+      "average_speed_kmh": 20,
+      "points": [
+        [
+          366.67,
+          325.0
+        ],
+        [
+          633.33,
+          325.0
+        ]
+      ]
+    },
+    {
+      "id": "R06",
+      "name": "Market Avenue 2",
+      "source": "F",
+      "target": "X",
+      "one_way": false,
+      "distance_km": 1.07,
+      "average_speed_kmh": 60,
+      "points": [
+        [
+          633.33,
+          325.0
+        ],
+        [
+          900.0,
+          325.0
+        ]
+      ]
+    },
+    {
+      "id": "R07",
+      "name": "Market Avenue 3",
+      "source": "H",
+      "target": "I",
+      "one_way": false,
+      "distance_km": 1.07,
+      "average_speed_kmh": 35,
+      "points": [
+        [
+          100.0,
+          550.0
+        ],
+        [
+          366.67,
+          550.0
+        ]
+      ]
+    },
+    {
+      "id": "R08",
+      "name": "Market Avenue 3",
+      "source": "I",
+      "target": "J",
+      "one_way": false,
+      "distance_km": 1.07,
+      "average_speed_kmh": 35,
+      "points": [
+        [
+          366.67,
+          550.0
+        ],
+        [
+          633.33,
+          550.0
+        ]
+      ]
+    },
+    {
+      "id": "R09",
+      "name": "Market Avenue 3",
+      "source": "J",
+      "target": "G",
+      "one_way": false,
+      "distance_km": 1.07,
+      "average_speed_kmh": 40,
+      "points": [
+        [
+          633.33,
+          550.0
+        ],
+        [
+          900.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "id": "R10",
+      "name": "Market Street 1",
+      "source": "S",
+      "target": "D",
+      "one_way": false,
+      "distance_km": 0.9,
+      "average_speed_kmh": 55,
+      "points": [
+        [
+          100.0,
+          100.0
+        ],
+        [
+          100.0,
+          325.0
+        ]
+      ]
+    },
+    {
+      "id": "R11",
+      "name": "Market Street 2",
+      "source": "E",
+      "target": "A",
+      "one_way": true,
+      "distance_km": 0.9,
+      "average_speed_kmh": 35,
+      "points": [
+        [
+          366.67,
+          325.0
+        ],
+        [
+          366.67,
+          100.0
+        ]
+      ]
+    },
+    {
+      "id": "R12",
+      "name": "Market Street 3",
+      "source": "B",
+      "target": "F",
+      "one_way": true,
+      "distance_km": 0.9,
+      "average_speed_kmh": 45,
+      "points": [
+        [
+          633.33,
+          100.0
+        ],
+        [
+          633.33,
+          325.0
+        ]
+      ]
+    },
+    {
+      "id": "R13",
+      "name": "Market Street 4",
+      "source": "C",
+      "target": "X",
+      "one_way": false,
+      "distance_km": 0.9,
+      "average_speed_kmh": 55,
+      "points": [
+        [
+          900.0,
+          100.0
+        ],
+        [
+          900.0,
+          325.0
+        ]
+      ]
+    },
+    {
+      "id": "R14",
+      "name": "Market Street 1",
+      "source": "D",
+      "target": "H",
+      "one_way": false,
+      "distance_km": 0.9,
+      "average_speed_kmh": 25,
+      "points": [
+        [
+          100.0,
+          325.0
+        ],
+        [
+          100.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "id": "R15",
+      "name": "Market Street 2",
+      "source": "E",
+      "target": "I",
+      "one_way": true,
+      "distance_km": 0.9,
+      "average_speed_kmh": 40,
+      "points": [
+        [
+          366.67,
+          325.0
+        ],
+        [
+          366.67,
+          550.0
+        ]
+      ]
+    },
+    {
+      "id": "R16",
+      "name": "Market Street 3",
+      "source": "F",
+      "target": "J",
+      "one_way": false,
+      "distance_km": 0.9,
+      "average_speed_kmh": 35,
+      "points": [
+        [
+          633.33,
+          325.0
+        ],
+        [
+          633.33,
+          550.0
+        ]
+      ]
+    },
+    {
+      "id": "R17",
+      "name": "Market Street 4",
+      "source": "X",
+      "target": "G",
+      "one_way": false,
+      "distance_km": 0.9,
+      "average_speed_kmh": 30,
+      "points": [
+        [
+          900.0,
+          325.0
+        ],
+        [
+          900.0,
+          550.0
+        ]
+      ]
+    }
+  ],
+  "features": [],
+  "seed": 10
+}

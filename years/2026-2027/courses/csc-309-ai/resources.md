@@ -3,7 +3,7 @@
 ## Delivered materials
 
 - [Week 01 theory and practical](modules/01-foundations-and-philosophy/week-01/README.md)
-- [Week 02 agent materials and recording](modules/02-intelligent-agents-and-simulation/week-02/README.md)
+- [Week 03 agent materials and recording](modules/02-intelligent-agents-and-simulation/week-03/README.md)
 
 ## Student setup guides
 

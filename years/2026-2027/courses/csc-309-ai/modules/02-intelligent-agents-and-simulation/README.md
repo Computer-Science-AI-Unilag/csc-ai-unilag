@@ -10,4 +10,5 @@ This module examines agents as systems that perceive their environment, select a
 
 | Week | Topic | Materials |
 | --- | --- | --- |
-| [Week 02](week-02/README.md) | Intelligent Agents and Agent Architectures | YouTube recording, lecture notes, PEAS simulation material |
+| [Week 03](week-03/README.md) | Intelligent Agents and Agent Architectures | YouTube recording, lecture notes, PEAS simulation material |
+| [Week 04](week-04/README.md) | Intelligent Agents and Simulation II | Lecture recording; shared module materials |

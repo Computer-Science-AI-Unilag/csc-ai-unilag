@@ -1,0 +1,476 @@
+{
+  "name": "Canal Crossing",
+  "description": "The central bridge is the only canal crossing.",
+  "start": "S",
+  "goal": "G",
+  "km_per_unit": 0.004,
+  "junctions": {
+    "S": [
+      100.0,
+      100.0
+    ],
+    "A": [
+      300.0,
+      100.0
+    ],
+    "B": [
+      500.0,
+      100.0
+    ],
+    "C": [
+      700.0,
+      100.0
+    ],
+    "D": [
+      900.0,
+      100.0
+    ],
+    "E": [
+      100.0,
+      325.0
+    ],
+    "F": [
+      300.0,
+      325.0
+    ],
+    "X": [
+      500.0,
+      325.0
+    ],
+    "H": [
+      700.0,
+      325.0
+    ],
+    "I": [
+      900.0,
+      325.0
+    ],
+    "J": [
+      100.0,
+      550.0
+    ],
+    "K": [
+      300.0,
+      550.0
+    ],
+    "L": [
+      500.0,
+      550.0
+    ],
+    "M": [
+      700.0,
+      550.0
+    ],
+    "G": [
+      900.0,
+      550.0
+    ]
+  },
+  "roads": [
+    {
+      "id": "R01",
+      "name": "Canal Avenue 1",
+      "source": "S",
+      "target": "A",
+      "one_way": false,
+      "distance_km": 0.8,
+      "average_speed_kmh": 30,
+      "points": [
+        [
+          100.0,
+          100.0
+        ],
+        [
+          300.0,
+          100.0
+        ]
+      ]
+    },
+    {
+      "id": "R02",
+      "name": "Canal Avenue 1",
+      "source": "A",
+      "target": "B",
+      "one_way": false,
+      "distance_km": 0.8,
+      "average_speed_kmh": 45,
+      "points": [
+        [
+          300.0,
+          100.0
+        ],
+        [
+          500.0,
+          100.0
+        ]
+      ]
+    },
+    {
+      "id": "R03",
+      "name": "Canal Avenue 1",
+      "source": "C",
+      "target": "D",
+      "one_way": false,
+      "distance_km": 0.8,
+      "average_speed_kmh": 30,
+      "points": [
+        [
+          700.0,
+          100.0
+        ],
+        [
+          900.0,
+          100.0
+        ]
+      ]
+    },
+    {
+      "id": "R04",
+      "name": "Canal Avenue 2",
+      "source": "F",
+      "target": "E",
+      "one_way": true,
+      "distance_km": 0.8,
+      "average_speed_kmh": 60,
+      "points": [
+        [
+          300.0,
+          325.0
+        ],
+        [
+          100.0,
+          325.0
+        ]
+      ]
+    },
+    {
+      "id": "R05",
+      "name": "Canal Avenue 2",
+      "source": "F",
+      "target": "X",
+      "one_way": false,
+      "distance_km": 0.8,
+      "average_speed_kmh": 30,
+      "points": [
+        [
+          300.0,
+          325.0
+        ],
+        [
+          500.0,
+          325.0
+        ]
+      ]
+    },
+    {
+      "id": "R06",
+      "name": "Canal Avenue 2",
+      "source": "H",
+      "target": "X",
+      "one_way": false,
+      "distance_km": 0.8,
+      "average_speed_kmh": 50,
+      "points": [
+        [
+          700.0,
+          325.0
+        ],
+        [
+          500.0,
+          325.0
+        ]
+      ]
+    },
+    {
+      "id": "R07",
+      "name": "Canal Avenue 2",
+      "source": "H",
+      "target": "I",
+      "one_way": true,
+      "distance_km": 0.8,
+      "average_speed_kmh": 40,
+      "points": [
+        [
+          700.0,
+          325.0
+        ],
+        [
+          900.0,
+          325.0
+        ]
+      ]
+    },
+    {
+      "id": "R08",
+      "name": "Canal Avenue 3",
+      "source": "J",
+      "target": "K",
+      "one_way": false,
+      "distance_km": 0.8,
+      "average_speed_kmh": 50,
+      "points": [
+        [
+          100.0,
+          550.0
+        ],
+        [
+          300.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "id": "R09",
+      "name": "Canal Avenue 3",
+      "source": "K",
+      "target": "L",
+      "one_way": false,
+      "distance_km": 0.8,
+      "average_speed_kmh": 20,
+      "points": [
+        [
+          300.0,
+          550.0
+        ],
+        [
+          500.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "id": "R10",
+      "name": "Canal Avenue 3",
+      "source": "M",
+      "target": "G",
+      "one_way": false,
+      "distance_km": 0.8,
+      "average_speed_kmh": 60,
+      "points": [
+        [
+          700.0,
+          550.0
+        ],
+        [
+          900.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "id": "R11",
+      "name": "Canal Street 1",
+      "source": "S",
+      "target": "E",
+      "one_way": false,
+      "distance_km": 0.9,
+      "average_speed_kmh": 60,
+      "points": [
+        [
+          100.0,
+          100.0
+        ],
+        [
+          100.0,
+          325.0
+        ]
+      ]
+    },
+    {
+      "id": "R12",
+      "name": "Canal Street 2",
+      "source": "F",
+      "target": "A",
+      "one_way": true,
+      "distance_km": 0.9,
+      "average_speed_kmh": 60,
+      "points": [
+        [
+          300.0,
+          325.0
+        ],
+        [
+          300.0,
+          100.0
+        ]
+      ]
+    },
+    {
+      "id": "R13",
+      "name": "Canal Street 3",
+      "source": "B",
+      "target": "X",
+      "one_way": false,
+      "distance_km": 0.9,
+      "average_speed_kmh": 30,
+      "points": [
+        [
+          500.0,
+          100.0
+        ],
+        [
+          500.0,
+          325.0
+        ]
+      ]
+    },
+    {
+      "id": "R14",
+      "name": "Canal Street 4",
+      "source": "H",
+      "target": "C",
+      "one_way": true,
+      "distance_km": 0.9,
+      "average_speed_kmh": 50,
+      "points": [
+        [
+          700.0,
+          325.0
+        ],
+        [
+          700.0,
+          100.0
+        ]
+      ]
+    },
+    {
+      "id": "R15",
+      "name": "Canal Street 5",
+      "source": "D",
+      "target": "I",
+      "one_way": false,
+      "distance_km": 0.9,
+      "average_speed_kmh": 55,
+      "points": [
+        [
+          900.0,
+          100.0
+        ],
+        [
+          900.0,
+          325.0
+        ]
+      ]
+    },
+    {
+      "id": "R16",
+      "name": "Canal Street 1",
+      "source": "E",
+      "target": "J",
+      "one_way": false,
+      "distance_km": 0.9,
+      "average_speed_kmh": 35,
+      "points": [
+        [
+          100.0,
+          325.0
+        ],
+        [
+          100.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "id": "R17",
+      "name": "Canal Street 2",
+      "source": "F",
+      "target": "K",
+      "one_way": false,
+      "distance_km": 0.9,
+      "average_speed_kmh": 60,
+      "points": [
+        [
+          300.0,
+          325.0
+        ],
+        [
+          300.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "id": "R18",
+      "name": "Canal Street 3",
+      "source": "L",
+      "target": "X",
+      "one_way": true,
+      "distance_km": 0.9,
+      "average_speed_kmh": 30,
+      "points": [
+        [
+          500.0,
+          550.0
+        ],
+        [
+          500.0,
+          325.0
+        ]
+      ]
+    },
+    {
+      "id": "R19",
+      "name": "Canal Street 4",
+      "source": "H",
+      "target": "M",
+      "one_way": true,
+      "distance_km": 0.9,
+      "average_speed_kmh": 25,
+      "points": [
+        [
+          700.0,
+          325.0
+        ],
+        [
+          700.0,
+          550.0
+        ]
+      ]
+    },
+    {
+      "id": "R20",
+      "name": "Canal Street 5",
+      "source": "I",
+      "target": "G",
+      "one_way": false,
+      "distance_km": 0.9,
+      "average_speed_kmh": 20,
+      "points": [
+        [
+          900.0,
+          325.0
+        ],
+        [
+          900.0,
+          550.0
+        ]
+      ]
+    }
+  ],
+  "features": [
+    {
+      "kind": "water",
+      "points": [
+        [
+          550,
+          0
+        ],
+        [
+          650,
+          0
+        ],
+        [
+          650,
+          650
+        ],
+        [
+          550,
+          650
+        ]
+      ],
+      "label": "Canal"
+    }
+  ],
+  "seed": 11
+}
